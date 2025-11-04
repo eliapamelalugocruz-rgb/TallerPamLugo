@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portafolio — Pamela Lugo Cruz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">PL</div>
+        <div>
+          <div class="nombre">Pamela Lugo Cruz</div>
+          <div class="subtitulo">Estudiante de Licenciatura en Informática — UAQ</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">Acerca</a>
+        <a href="#skills">Habilidades</a>
+        <a href="#portfolio">Portafolio</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card about" id="about">
+        <h1>Hola, soy Pamela Lugo Cruz</h1>
+        <p>Tengo 19 años y soy estudiante de Licenciatura en Informática en 
+            la Universidad Autónoma de Querétaro (UAQ). Me apasiona la tecnología, 
+            el aprendizaje continuo y el desarrollo de soluciones digitales eficientes. 
+            Disfruto especialmente el trabajo con bases de datos y el desarrollo web.</p>
+
+        <div class="skills" id="skills">
+          <div class="col card">
+            <h3>Habilidades duras</h3>
+            <ul class="skill-list">
+              <li>HTML, CSS, JavaScript </li>
+              <li>Bases de datos SQL / MySQL</li>
+              <li>Python básico</li>
+              <li>Inglés — Nivel medio</li>
+              <li>Gestión de proyectos</li>
+            </ul>
+          </div>
+
+          <div class="col card">
+            <h3>Habilidades blandas</h3>
+            <ul class="skill-list">
+              <li>Liderazgo</li>
+              <li>Trabajo en equipo</li>
+              <li>Responsabilidad</li>
+              <li>Comunicación efectiva</li>
+              <li>Organización y aprendizaje rápido</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="btn-container">
+          <a class="btn" href="#portfolio">Ver proyectos</a>
+        </div>
+      </div>
+
+      <aside class="card perfil">
+        <img src="IMG/perfil.jpg" alt="Foto de Pamela Lugo Cruz" class="foto-perfil">
+        <div class="resumen">
+          <strong>Resumen rápido</strong>
+          <p>Estudiante de Informática interesada en bases de datos, desarrollo web y experiencia de usuario. 
+            Me gusta aprender y aplicar mis conocimientos en proyectos reales.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="card" id="portfolio">
+      <h2>Portafolio</h2>
+      <p>Aquí encuentras algunos proyectos escolares o personales.</p>
+
+      <div class="portfolio-grid">
+        <article class="project">
+          <img src="IMG/pagina.jpg" alt="pagina">
+          <div class="project-body">
+            <h3>Proyectos escolares</h3>
+            <p><b>--Sistema de control de inventarios:<br></b>
+                Desarrollé una base de datos en MySQL y una interfaz web 
+                con HTML, CSS y PHP para registrar productos, controlar 
+                existencias y generar reportes automáticos.<br>
+
+                <b>--Página web informativa sobre ciberseguridad:<br></b>
+                Proyecto en equipo donde diseñamos un sitio educativo con 
+                buenas prácticas para proteger datos personales y 
+                contraseñas seguras.<br>
+
+                <b>--Aplicación de gestión de tareas:<br></b>
+                Realizada en Java, permite crear, editar y eliminar tareas, 
+                con un sistema de prioridad y notificaciones locales.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="IMG/gestor.jpg" alt="gestor">
+          <div class="project-body">
+            <h3>Proyectos personales</h3>
+            <p><b>--Portafolio personal:</b><br>
+                Creación de esta página web para mostrar mis habilidades, 
+                proyectos y experiencia académica.<br>
+
+                <b>--Diseño de base de datos para cafetería:<br></b>
+                Proyecto personal donde estructuré una base de datos con 
+                relaciones entre ventas, clientes y proveedores.<br>
+
+                <b>--Mini blog en HTML y CSS:<br></b>
+                Pequeño sitio web estático para practicar diseño 
+                responsivo y uso de estilos personalizados.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="card contact" id="contact">
+      <h2>Contacto</h2>
+      
+
+      <div class="contact-grid">
+        <div>
+          <div class="contact-item">
+            <strong>Email</strong>
+            <div>eliapamelalugocruz@gmail.com</div>
+          </div>
+
+          <div class="contact-item">
+            <strong>Teléfono</strong>
+            <div>+52 55 4879 1670</div>
+          </div>
+
+          <div class="contact-item">
+            <strong>Ubicación</strong>
+            <div>Querétaro, México</div>
+          </div>
+        </div>
+
+        <form class="card contact-form">
+          <label for="name">Nombre</label>
+          <input id="name" placeholder="Tu nombre" />
+          <label for="email">Correo</label>
+          <input id="email" placeholder="tucorreo@example.com" />
+          <label for="msg">Mensaje</label>
+          <textarea id="msg" rows="4" placeholder="Hola, estoy interesad@ en tu trabajo..."></textarea>
+          <div><a href="#" class="btn">Enviar </a></div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div>© 2025 Pamela Lugo Cruz — Portafolio personal</div>
+    </footer>
+  </div>
+</body>
+</html>
